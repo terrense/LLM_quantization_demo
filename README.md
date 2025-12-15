@@ -1,9 +1,5 @@
-# LLM_quantization_demo
-a small demo to feel quantization technology for LLM
-
-
 # LLM Quantization Demo
-
+a small demo to feel quantization technology for LLM
 A comprehensive demonstration of Large Language Model quantization techniques using Qwen2.5-VL, including model quantization, LoRA fine-tuning merge, and batch image analysis for facial symptom recognition.
 
 ## Overview
